@@ -1,7 +1,9 @@
 require(dotenv).config();
 
 const express = require("express");
+const cors = require('cors');
 const app = express();
+
 app.use(expressjson());// for data in and out
 app.use( cors("*"));
 
